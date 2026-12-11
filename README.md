@@ -2,19 +2,23 @@
 
 Windows 11 x64向けのコンパクトな音量ミキサーです。横スライダーでアプリの音量・ミュート、出力先・入力先を操作できます。
 
+開発・発行　Mezon-R　© 2026 Mezon-R
+
 ## ダウンロード
 
-**[SoundMixerR v0.2.21をダウンロード（Windows 11 x64・ZIP・約0.65 MB）](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.21/SoundMixerR-v0.2.21-win-x64.zip)**
+**[SoundMixerR v0.2.22をダウンロード（Windows 11 x64・ZIP・約0.66 MB）](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.22/SoundMixerR-v0.2.22-win-x64.zip)**
 
-- [SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.21/SHA256SUMS.txt) / [更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.21)
+- [SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.22/SHA256SUMS.txt) / [更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.22)
 - **.NET 10 Desktop Runtime（x64）が別途必要です。ランタイムは同梱していません。** [Microsoft公式ダウンロード](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)の「.NET Desktop Runtime」からWindows x64をインストールしてください。通常の「.NET Runtime」だけでは起動できません。
 - ZIPをすべて新しいフォルダーへ展開して、`SoundMixerR.exe`を起動してください。
 
 ![SoundMixerRのデモ表示](assets/preview.png)
 
-説明用のデモ表示です。機器名・アプリ名は例です。
+旧版のデモ表示です。機器名・アプリ名は例です。現行版では設定ボタンの左に「？」があります。
 
-v0.2.21からランタイム非同梱の小さな配布へ変更しました。アプリの機能はv0.2.20を引き継いでいます。[配布構成と検証結果](docs/verification-v0.2.21.md)を参照してください。
+メイン画面の右上にある「？」から「ヘルプ」と「このアプリについて」を開けます。F1 でヘルプを開くと、音量を調整しながら操作方法や現在のホットキーを確認できます。詳しい手順は「詳しい使い方を開く」で同梱の説明書を参照してください。
+
+トレイアイコンの右クリックメニューからも、ヘルプやバージョン情報を表示できます。トレイ収納中や最小化中は、ミキサーも一緒に開きます。
 
 ## 使い方
 
@@ -38,10 +42,10 @@ Windowsに登録されたパッケージアプリのアイコンも取得して�
 
 - トレイの左クリック、または `Ctrl + Alt + V` で表示を切り替えます。ホットキーは設定から変更できます。
 - 通常表示中はタスクバーにも表示します。「最小化時にタスクバーから非表示にする」は初期値ONです。OFFでは最小化してもタスクバーに残ります。
-- Esc・トレイの「収納」でトレイへしまいます。外クリックでは収納しません。
+- メイン画面の Esc またはトレイの「トレイに収納」でしまいます。外クリックでは収納しません。
 - ピンボタンで最前面表示を切り替えます。ヘッダーのドラッグで移動できます。
 - ヘッダーの×・Alt+F4では「終了しますか？」を表示し、OKで終了します。キャンセル・Esc・確認画面の×で戻れます。トレイ・設定の明示的な終了は確認なしで終了します。
-- 設定・詳細を開いている間はメインを操作できません。他のアプリへは切り替えられます。
+- 設定・詳細・終了確認・「このアプリについて」を開いている間は、トレイの「開いている画面に戻る」でその画面を前面に戻せます。他のアプリへは切り替えられます。
 - 設定・詳細で選択リストを開いたままEscを押すと、まずリストだけ閉じます。
 
 起動時にホットキーを登録できなかった場合も、表示・固定・位置などは保存できます。競合を解消したら、設定の「ホットキーを再登録」から再試行できます。
@@ -56,7 +60,7 @@ Windowsに登録されたパッケージアプリのアイコンも取得して�
 
 マイク音量・ミュートは機器共通です。アプリごとのマイク音量バーは設けていません。アプリ別の機器設定はWindowsの非公開APIを使用し、対応しない環境では取得・変更エラーを表示します。
 
-状態・UIと展開EXEの起動・終了をローカルで検査しています。検証範囲と未確認事項は [v0.2.19の検証結果](docs/verification-v0.2.19.md) を参照してください。
+状態・UIと展開EXEの起動・終了をローカルで検査しています。検証範囲と未確認事項は [v0.2.22の検証結果](docs/verification-v0.2.22.md) を参照してください。
 
 ## このリポジトリについて
 
