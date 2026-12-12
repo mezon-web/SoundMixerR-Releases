@@ -6,9 +6,9 @@ Windows 11 x64向けのコンパクトな音量ミキサーです。横スライ
 
 ## ダウンロード
 
-**[SoundMixerR v0.2.22をダウンロード（Windows 11 x64・ZIP・約0.66 MB）](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.22/SoundMixerR-v0.2.22-win-x64.zip)**
+**[SoundMixerR v0.2.23をダウンロード（Windows 11 x64・ZIP）](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.23/SoundMixerR-v0.2.23-win-x64.zip)**
 
-- [SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.22/SHA256SUMS.txt) / [更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.22)
+- [SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.23/SHA256SUMS.txt) / [更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.23)
 - **.NET 10 Desktop Runtime（x64）が別途必要です。ランタイムは同梱していません。** [Microsoft公式ダウンロード](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)の「.NET Desktop Runtime」からWindows x64をインストールしてください。通常の「.NET Runtime」だけでは起動できません。
 - ZIPをすべて新しいフォルダーへ展開して、`SoundMixerR.exe`を起動してください。
 
@@ -52,7 +52,7 @@ Windowsに登録されたパッケージアプリのアイコンも取得して�
 
 設定でコンパクト表示とゆったり表示を選べます。起動は手動で、スタートアップ登録機能はありません。
 
-設定は `%LOCALAPPDATA%\SoundMixerR\settings.json` に保存します。更新時はアプリを終了し、新しいZIPを別フォルダーへ展開してください。起動時に過去の音量を強制適用することはありません。
+設定を起動用EXEの隣の「UserData」に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に「UserData」を新しいEXEの隣にコピーしてください。 保存先が書き込み不可の場合は起動時に警告して終了します。別の場所には保存しません。 設定ファイルは `UserData\settings.json` です。起動時に過去の音量を強制適用することはありません。
 
 ## 制約と検証
 
@@ -60,7 +60,7 @@ Windowsに登録されたパッケージアプリのアイコンも取得して�
 
 マイク音量・ミュートは機器共通です。アプリごとのマイク音量バーは設けていません。アプリ別の機器設定はWindowsの非公開APIを使用し、対応しない環境では取得・変更エラーを表示します。
 
-状態・UIと展開EXEの起動・終了をローカルで検査しています。検証範囲と未確認事項は [v0.2.22の検証結果](docs/verification-v0.2.22.md) を参照してください。
+状態・UIと展開EXEの起動・終了をローカルで検査しています。検証範囲と未確認事項は [v0.2.23の検証結果](docs/verification-v0.2.23.md) を参照してください。
 
 ## このリポジトリについて
 
