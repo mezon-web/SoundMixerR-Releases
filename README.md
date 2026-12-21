@@ -2,19 +2,15 @@
 
 Windows 11 x64向けのコンパクトな音量ミキサーです。横スライダーでアプリの音量・ミュート、出力先・入力先を操作できます。
 
-開発・発行　Mezon-R　© 2026 Mezon-R
+**[本体をダウンロード](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.23/SoundMixerR-v0.2.23-win-x64.zip)**　｜　v0.2.23・Windows 11 x64・ZIP・約656 KB
 
-## ダウンロード
+[検証結果](docs/verification-v0.2.23.md)　｜　[更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.23)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SoundMixerR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.23/SHA256SUMS.txt)
 
-**[SoundMixerR v0.2.23をダウンロード（Windows 11 x64・ZIP）](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.23/SoundMixerR-v0.2.23-win-x64.zip)**
+[.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。通常の「.NET Runtime」だけでは起動できません。
 
-- [SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.23/SHA256SUMS.txt) / [更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.23)
-- **.NET 10 Desktop Runtime（x64）が別途必要です。ランタイムは同梱していません。** [Microsoft公式ダウンロード](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0)の「.NET Desktop Runtime」からWindows x64をインストールしてください。通常の「.NET Runtime」だけでは起動できません。
-- ZIPをすべて新しいフォルダーへ展開して、`SoundMixerR.exe`を起動してください。
+![音量スライダーとヘルプボタンが並ぶコンパクト表示の例](assets/preview.png)
 
-![SoundMixerRのデモ表示](assets/preview.png)
-
-旧版のデモ表示です。機器名・アプリ名は例です。現行版では設定ボタンの左に「？」があります。
+機器名とアプリ名はデモ用の例です。
 
 メイン画面の右上にある「？」から「ヘルプ」と「このアプリについて」を開けます。F1 でヘルプを開くと、音量を調整しながら操作方法や現在のホットキーを確認できます。詳しい手順は「詳しい使い方を開く」で同梱の説明書を参照してください。
 
@@ -52,7 +48,14 @@ Windowsに登録されたパッケージアプリのアイコンも取得して�
 
 設定でコンパクト表示とゆったり表示を選べます。起動は手動で、スタートアップ登録機能はありません。
 
-設定を起動用EXEの隣の「UserData」に保存します。旧保存先のデータは残りますが、自動移行されず初期状態で始まります。今後の更新時は、終了後に「UserData」を新しいEXEの隣にコピーしてください。 保存先が書き込み不可の場合は起動時に警告して終了します。別の場所には保存しません。 設定ファイルは `UserData\settings.json` です。起動時に過去の音量を強制適用することはありません。
+## 設定と更新
+
+v0.2.23から、設定を起動用EXEの隣の`UserData`に保存します。
+
+- **v0.2.22以前からの更新**　旧保存先のデータはそのまま残ります。自動移行は行わず、初期状態で起動します。
+- **v0.2.23から次の版への更新**　アプリを終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
+
+保存先に書き込めない場合は、起動時に警告を表示して終了します。別の場所には保存しません。
 
 ## 制約と検証
 
@@ -68,3 +71,7 @@ Windowsに登録されたパッケージアプリのアイコンも取得して�
 GitHubが自動表示する「Source code」は、この配布リポジトリの説明書・画像のアーカイブです。アプリ本体は正式な配布ZIPから入手してください。
 
 [変更履歴](CHANGELOG.md) / [第三者ソフトウェアの表記](SOUNDMIXERR-NOTICES.txt)
+
+## クレジット
+
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
