@@ -1,10 +1,10 @@
-# SoundMixerR 🎚️
+# SoundMixerR 🎚️　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=U291bmRNaXhlclI)</sup></sub>
 
 Windows 11 x64向けのコンパクトな音量ミキサーです。横スライダーでアプリの音量・ミュート、出力先・入力先を操作できます。
 
 **[本体をダウンロード](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.24/SoundMixerR-v0.2.24-win-x64.zip)**　｜　v0.2.24・Windows 11 x64・ZIP・約663 KB
 
-[検証結果](docs/verification-v0.2.24.md)　｜　[更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.24)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SoundMixerR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.24/SHA256SUMS.txt)
+<sup>[検証結果](docs/verification-v0.2.24.md)　｜　[更新内容](https://github.com/mezon-web/SoundMixerR-Releases/releases/tag/v0.2.24)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/SoundMixerR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/SoundMixerR-Releases/releases/download/v0.2.24/SHA256SUMS.txt)</sup>
 
 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0) が必要です。通常の「.NET Runtime」だけでは起動できません。
 
